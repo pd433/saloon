@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mohan Beauty Salon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>Mohan Beauty Salon</h1>
+<p>Your Style, Our Passion</p>
+<button onclick="exploreSalon()">Explore Salon</button>
+</div>
+
+</section>
+
+
+<!-- ABOUT SALON -->
+
+<section class="about">
+
+<h2>About Our Salon</h2>
+
+<p>
+Welcome to Mohan Beauty Salon. We provide professional beauty services
+including hair styling, makeup, facials and spa treatments. Our goal is
+to enhance your natural beauty with premium care.
+</p>
+
+</section>
+
+
+<!-- SERVICES MOSAIC -->
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="service-container">
+
+<div class="service hair">
+<h3>Hair Styling</h3>
+<p>Professional haircut and styling to match your personality and towards the fashion trends.</p>
+</div>
+
+<div class="service makeup">
+<h3>Makeup</h3>
+<p>Party, bridal and professional makeup services are done here by using a premium cosmetics.</p>
+</div>
+
+<div class="service facial">
+<h3>Facial</h3>
+<p>Deep skin treatment to refresh and brighten your face naturally.</p>
+</div>
+
+<div class="service spa">
+<h3>Hair Spa</h3>
+<p>Relaxing hair spa treatments that nourish and strengthen your hair.</p>
+</div>
+
+<div class="service manicure">
+<h3>Manicure</h3>
+<p>Professional nail care that keeps your hands soft and beautiful.</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- BOOKING -->
+
+<section class="booking">
+
+<h2>Book Appointment</h2>
+
+<form onsubmit="submitBooking(event)">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<select required>
+<option>Select Service</option>
+<option>Hair Styling</option>
+<option>Makeup</option>
+<option>Facial</option>
+<option>Hair Spa</option>
+<option>Manicure</option>
+</select>
+
+<input type="date" required>
+
+<button type="submit">Submit Booking</button>
+
+</form>
+
+<p id="success"></p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
